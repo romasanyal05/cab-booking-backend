@@ -13,7 +13,9 @@ const nodemailer = require("nodemailer");
 /* =========================
    Middleware
 ========================= */
-app.use(cors());
+app.use(cors({
+  origin: "https://cab-booking-frontend-flax.vercel.app"
+}));
 app.use(express.json());
 
 /* =========================
